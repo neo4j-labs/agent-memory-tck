@@ -69,7 +69,7 @@ The PRD specified Gherkin `.feature` files, but the plan adopted **pytest classe
 
 - **Package structure** (`clients/typescript/`) with `package.json`, `tsconfig.json`, `tsup.config.ts`, `vitest.config.ts` — builds to ESM with `.d.ts` declarations via three subpath exports (`.`, `./middleware/vercel-ai`, `./mcp`)
 - **Core types** (`src/types.ts`, 229 lines) mirroring TCK Pydantic models 1:1 with snake_case-to-camelCase wire format conversion
-- **HTTP transport** (`src/transport/http.ts`, 152 lines) using only `fetch()` — compatible with Node.js 20+, Bun, Cloudflare Workers, and Vercel Edge Runtime
+- **HTTP transport** (`src/transport/http.ts`, 152 lines) using only `fetch()` — compatible with patched Node.js 22, 24, and 26 releases, Bun, Cloudflare Workers, and Vercel Edge Runtime
 - **MemoryClient** with three sub-clients:
   - `ShortTermMemory` — addMessage, getConversation, searchMessages, listSessions, deleteMessage, clearSession
   - `LongTermMemory` — addEntity, addPreference, addFact, searchEntities, searchPreferences, getEntityByName, getRelatedEntities, addRelationship, mergeDuplicateEntities

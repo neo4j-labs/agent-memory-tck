@@ -11,7 +11,7 @@ A simple chat application where the AI assistant remembers conversation history 
 
 == Prerequisites
 
-* Node.js 20+ or Bun
+* Node.js 22.23.4, 24.22.1, 26.12.1, or a later release in those supported lines; or Bun
 * An OpenAI API key
 * Either a `nams_*` API key for `https://memory.neo4jlabs.com/v1` (recommended) or a local Neo4j + bridge server
 

@@ -19,7 +19,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24.22.1'
       - name: Ensure E2E workspace is Active
         if: env.MEMORY_API_KEY != ''
         env:
@@ -392,7 +392,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24.22.1'
 
       - name: Install uv
         uses: astral-sh/setup-uv@v4

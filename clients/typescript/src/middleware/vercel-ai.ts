@@ -196,7 +196,7 @@ export function agentMemoryMiddleware(
 }
 
 function cryptoRandom(): string {
-  // Every supported runtime (Node 20+, Bun, Deno, Workers, modern browsers)
+  // Every supported runtime (patched Node.js 22/24/26, Bun, Deno, Workers, browsers)
   // exposes crypto.randomUUID. We fall back to crypto.getRandomValues with
   // base36 encoding for older or stripped-down environments — both APIs use
   // the platform CSPRNG. Math.random would be cryptographically insecure.
