@@ -7,7 +7,7 @@ Memory Service.
 
 ## Prerequisites
 
-- Node.js 20+
+- Node.js 22.23.4, 24.22.1, 26.12.1, or a later release in those supported lines
 - A `MEMORY_API_KEY` from [memory.neo4jlabs.com](https://memory.neo4jlabs.com)
 
 ## The examples

@@ -1,4 +1,4 @@
-// Run with Node.js 20+: node .github/scripts/ensure-e2e-workspace.js
+// Run with Node.js 24.22.1+: node .github/scripts/ensure-e2e-workspace.js
 // GitHub Actions passes MEMORY_API_KEY as an environment variable.
 // API: https://memory.neo4jlabs.com/openapi.json
 const { setTimeout: sleep } = require('node:timers/promises');

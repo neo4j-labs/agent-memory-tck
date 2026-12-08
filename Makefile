@@ -11,7 +11,7 @@
 #
 # Prerequisites:
 #   - Python 3.10+ with uv (https://docs.astral.sh/uv/)
-#   - Node.js 20+ with npm
+#   - Node.js 22.23.4, 24.22.1, 26.12.1, or later in those lines; with npm
 #   - Go 1.21+
 #   - Docker and Docker Compose (for demo)
 #   - asciidoctor (for docs, install with: gem install asciidoctor)

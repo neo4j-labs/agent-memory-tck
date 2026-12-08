@@ -51,7 +51,7 @@ This demo showcases six AI agents written in five languages sharing the same Neo
 - Go 1.21+
 - .NET 8.0+ SDK
 - R >= 4.1 with plumber, httr2, jsonlite packages
-- Node.js 20+
+- Node.js 22.23.4, 24.22.1, 26.12.1, or a later release in those supported lines
 
 ### Step 1: Start Neo4j
 

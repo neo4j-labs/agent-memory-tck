@@ -22,7 +22,7 @@
   provenance, tool calls).
 - Zero-config construction — reads `MEMORY_API_KEY` from the
   environment and defaults to the hosted service.
-- Works in Node 20+, Bun, Deno, Cloudflare Workers, and Vercel Edge.
+- Works in patched Node.js 22, 24, and 26 releases, Bun, Deno, Cloudflare Workers, and Vercel Edge.
 - Five framework integrations: Vercel AI SDK middleware, MCP tools,
   LangChain JS, Mastra, and AWS Strands Agents.
 - Built-in request logging, request-id correlation, and edge-friendly
@@ -37,7 +37,7 @@
 npm install @neo4j-labs/agent-memory
 ```
 
-Requires Node.js 20+.
+Requires Node.js 22.23.4, 24.22.1, 26.12.1, or a later release in those supported lines. These versions include the fix for CVE-2026-111497; Node.js 20 and other end-of-life lines are not supported.
 
 ## 🚀 Quick start
 
